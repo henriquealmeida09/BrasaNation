@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: url('./images/crist.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+header {
+    background: rgba(0, 123, 46, 0.85);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 2rem;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    width: 90%;
+    max-width: 340px;
+    margin: 80px auto;
+    padding: 28px;
+    border-radius: 12px;
+    border: 2px solid #ffcc00;
+    text-align: center;
+}
+
+h2 {
+    color: #002776;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    text-align: left;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #002776;
+}
+
+input {
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #009b3a;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    background: #009b3a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #007c30;
+}
+
+.cadastro {
+    margin-top: 15px;
+    color: #444;
+}
+
+.cadastro a {
+    color: #002776;
+    font-weight: bold;
+    text-decoration: none;
+}

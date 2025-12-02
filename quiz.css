@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background: #e8f5e9;
+    position: relative;
+}
+
+
+header {
+    background: #009b3a;
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+
+header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 6px;
+    background: #ffcc00;
+}
+
+header h1 {
+    color: white;
+    font-size: 2rem;
+    position: relative;
+}
+
+
+nav {
+    margin-top: 10px;
+    position: relative;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    font-weight: bold;
+    text-decoration: none;
+    position: relative;
+}
+
+nav a.ativo {
+    text-decoration: underline;
+}
+
+
+body::before {
+    content: "";
+    display: block;
+    height: 92px;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #ffcc00;
+    margin: 30px auto;
+    position: relative;
+}
+
+
+.container h2 {
+    font-size: 1.8rem;
+    color: #002776;
+    margin-bottom: 15px;
+    position: sticky;
+    top: 100px;
+    background: white;
+    padding: 6px 0;
+    z-index: 5;
+}
+
+
+.container p {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+.quiz-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+}
+
+
+.card {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    border: 2px solid #009b3a;
+    position: relative;
+}
+
+
+.card::before {
+    content: "★";
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    font-size: 22px;
+    color: #ffcc00;
+}
+
+
+.card h3 {
+    color: #002776;
+    margin-bottom: 10px;
+}
+
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    background: #009b3a;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    position: relative;
+}
+
+button:hover {
+    background: #00b746;
+}
